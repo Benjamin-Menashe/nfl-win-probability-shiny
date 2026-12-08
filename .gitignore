@@ -1,0 +1,10 @@
+# R artifacts & serialized models (generated locally via build_data.R)
+.RData
+.Rhistory
+.Rproj.user/
+*.rds
+*.RDS
+
+# OS
+.DS_Store
+Thumbs.db
